@@ -1,0 +1,7 @@
+{
+  "name": "U Book Store",
+  "description": "A modern, glass-themed bookstore featuring print, ebooks, and audiobooks with Myanmar payment integration and AI recommendations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
